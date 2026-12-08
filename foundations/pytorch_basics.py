@@ -33,6 +33,7 @@ class Solution:
     def get_loss(self, prediction: TensorType[float], target: TensorType[float]) -> TensorType[float]:
         # Compute Mean Squared Error between prediction and target
         
+        
         # Use torch.nn.functional.mse_loss(prediction, target)
         return torch.nn.functional.mse_loss(prediction,target)
         pass
